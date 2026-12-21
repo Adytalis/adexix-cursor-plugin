@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "adexix": {
+      "url": "https://api.adexix.com/v1/mcp"
+    }
+  }
+}

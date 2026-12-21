@@ -1,0 +1,19 @@
+{
+  "name": "adexix",
+  "version": "0.2.8",
+  "description": "Catch up on your Adexix project and answer decision cards, with every agent reading the same project record. Signs in to your Adexix account.",
+  "author": {
+    "name": "Adytalis Ltd"
+  },
+  "homepage": "https://adexix.com",
+  "keywords": [
+    "adexix",
+    "project",
+    "decisions",
+    "planning",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "./skills",
+  "mcpServers": "./mcp.json"
+}
