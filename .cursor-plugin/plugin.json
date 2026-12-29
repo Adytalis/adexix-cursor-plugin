@@ -1,8 +1,8 @@
 {
   "name": "adexix",
   "displayName": "Adexix",
-  "version": "0.2.10",
-  "description": "Catch up on your Adexix project and see the decisions waiting on you, with every agent reading one record. Needs the Adexix desktop app, 0.3.0 or later.",
+  "version": "0.2.11",
+  "description": "Catch up on your Adexix project and see the decisions waiting on you, with every agent reading one record. Needs the Adexix desktop app, 0.3.0 or later. Privacy: https://adexix.com/privacy · Terms: https://adexix.com/terms",
   "author": {
     "name": "Adytalis Ltd"
   },

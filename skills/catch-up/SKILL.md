@@ -1,7 +1,7 @@
 ---
 name: catch-up
 description: >-
-  Catches a person up on their Adexix project in one short answer: what changed, decisions waiting on them, work in progress and the next step. Helpful when they come back after a break, start a session, or ask "where am I", "catch me up" or "what's next".
+  Catches a person up on their Adexix project in one short answer: what changed, decisions waiting on them, work in progress and the next step. Use it when they ask to catch up on their Adexix project, where it stands, or what is next in it.
 ---
 
 # Catch up on an Adexix project

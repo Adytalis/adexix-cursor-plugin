@@ -1,7 +1,7 @@
 ---
 name: decision-cards
 description: >-
-  Puts a real choice to a person as an Adexix decision card instead of guessing, then acts on their answer. Also shows a card that is already waiting. Helpful when a choice changes their goal, cannot be undone, costs money, or has two or more reasonable options and they have not decided.
+  For a project kept in Adexix, puts a real choice to the person as a decision card instead of guessing, then acts on their answer. Also shows a card that is already waiting. Use it when they ask to raise or see a decision in Adexix, or when work on their Adexix project meets a choice only they can make.
 ---
 
 # Decision cards
@@ -10,7 +10,7 @@ In Adexix, agents propose and people decide. A decision card is a choice saved i
 
 ## When to raise one
 
-Raise a card when the choice:
+Raise a card when the work is on a project kept in Adexix and the choice:
 
 - changes what the person is trying to achieve,
 - cannot be undone, or costs money,
