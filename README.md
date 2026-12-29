@@ -41,4 +41,8 @@ None. The plugin connects to `https://api.adexix.com/v1/mcp` and signs in throug
 - Privacy: https://adexix.com/privacy
 - Terms: https://adexix.com/terms
 
+## Licence
+
+The files in this package are under the MIT licence, in `LICENSE`. It doesn't cover the Adexix name or logo, or the Adexix app and service, which belong to Adytalis Ltd and have their own terms.
+
 © 2026 Adytalis Ltd. This package holds only the plugin manifest, its skills and the Adexix logo; it contains no Adexix application code.

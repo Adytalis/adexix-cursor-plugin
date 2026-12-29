@@ -1,12 +1,13 @@
 {
   "name": "adexix",
   "displayName": "Adexix",
-  "version": "0.2.9",
+  "version": "0.2.10",
   "description": "Catch up on your Adexix project and see the decisions waiting on you, with every agent reading one record. Needs the Adexix desktop app, 0.3.0 or later.",
   "author": {
     "name": "Adytalis Ltd"
   },
   "homepage": "https://adexix.com",
+  "license": "MIT",
   "keywords": [
     "adexix",
     "project",
